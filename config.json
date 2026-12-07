@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "ko-build/setup-ko",
+    "synced_tag": "v0.10",
+    "synced_commit": "61b4d1d396f5b2e7d6bb6fefdce3dc38d1a13445",
+    "archived": false
+  }
+}
